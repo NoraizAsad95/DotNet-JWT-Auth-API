@@ -1,0 +1,6 @@
+@WebAPI_JWT_Auth_HostAddress = http://localhost:5232
+
+GET {{WebAPI_JWT_Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
