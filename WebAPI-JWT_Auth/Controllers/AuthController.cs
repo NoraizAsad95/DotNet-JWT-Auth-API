@@ -54,7 +54,7 @@ namespace WebAPI_JWT_Auth.Controllers
 
             if (user == null || !BCrypt.Net.BCrypt.Verify(log.Password, user.PasswordHash))
             {
-                return Unauthorized("Invalid username or password");
+                return Unauthorized("Invalid username or Password");
             }
 
             var token = GenerateJwtToken(user);
